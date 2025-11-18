@@ -114,25 +114,9 @@ npm run dev
 
 ---
 
-## Sugerencias de mejora / posibles extensiones
-
-- Añadir validación y control de errores más detallado (loading, error states) para las peticiones HTTP.
-- Implementar tests unitarios (Jest + React Testing Library) para los hooks y componentes.
-- Normalizar el hook `useField` para permitir `reset` en `country-hook` y `ultimate-hooks`, igual que `routed-anecdotes`.
-- Añadir un README por subproyecto con instrucciones concretas y especificaciones de endpoints.
-
----
-
 ## Recursos y créditos
 
 - Ejercicios inspirados en: Full Stack Open — Parte 7 (https://fullstackopen.com/es/)
 - API pública usada: https://restcountries.com/
 
 ---
-
-Si quieres, puedo:
-
-- Añadir secciones con ejemplos de uso de cada hook (pequeños snippets).
-- Añadir instrucciones de desarrollo/despliegue más extendidas o tests de CI.
-
-¡Dime si prefieres que traduzca o amplíe alguna parte! 😊
